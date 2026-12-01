@@ -1611,8 +1611,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-01_115233.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-01T15:18:07.924Z",
+    "ig_media_id": "17998229532073845",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4042623299813284137",
+    "error": null
   },
   {
     "id": "dd-cafe-expresso-r2",
