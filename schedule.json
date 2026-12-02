@@ -1634,6 +1634,18 @@
     "error": null
   },
   {
+    "id": "cardapio-2026-12-02",
+    "client": "villa",
+    "tipo": "story",
+    "at": "2026-12-02T10:50:00-03:00",
+    "media": "media/villa/cardapio-2026-12-02.jpg",
+    "caption": "",
+    "origem": "cardapio_2026-12-02_104748.png",
+    "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "dd-japones-2-r2",
     "client": "villa",
     "at": "2026-12-02T11:00:00-03:00",
