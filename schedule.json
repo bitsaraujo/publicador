@@ -1676,13 +1676,12 @@
     "tries": 0
   },
   {
-    "id": "dd-pao-com-ovo-r2",
+    "id": "ft-sonho",
     "client": "villa",
     "at": "2026-12-03T15:00:00-03:00",
-    "media": "media/villa/dd-pao-com-ovo.mp4",
-    "caption": "Pão francês com ovo no Villa. 🍳 Simples e perfeito pra começar o dia.\n\nPassa no Villa e pede o seu.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#PaoComOvo #CafeDaManha #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 3635,
-    "validade_h": 6,
+    "media": "media/villa/ft-sonho.mp4",
+    "caption": "Sonho recheado no café do Villa. ✨\n\nPara aquela pausa da tarde.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#SonhoRecheado #CaféDaTarde #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
   },
@@ -1698,13 +1697,12 @@
     "tries": 0
   },
   {
-    "id": "dd-torta-frango-r2",
+    "id": "ft-omelete",
     "client": "villa",
     "at": "2026-12-07T08:30:00-03:00",
-    "media": "media/villa/dd-torta-frango.mp4",
-    "caption": "Torta de frango no Villa. 🥧 Massa dourada e recheio cremoso.\n\nPassa no Villa e pede o seu.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#TortaDeFrango #LancheNoVilla #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 3635,
-    "validade_h": 6,
+    "media": "media/villa/ft-omelete.mp4",
+    "caption": "Bom dia começa aqui: omelete com salada e um café. ☕\n\nVem tomar café da manhã no Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#CaféDaManhã #BomDia #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
   },
@@ -1720,6 +1718,16 @@
     "tries": 0
   },
   {
+    "id": "ft-buffet",
+    "client": "villa",
+    "at": "2026-12-09T09:30:00-03:00",
+    "media": "media/villa/ft-buffet.mp4",
+    "caption": "O almoço do Villa. 🍽️\n\nBuffet variado, de segunda a sexta.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #Buffet #ComidaDeVerdade #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "dd-japones-3-r2",
     "client": "villa",
     "at": "2026-12-09T11:00:00-03:00",
@@ -1727,6 +1735,16 @@
     "caption": "Japonês no buffet de hoje. 🍣\n\nToda quarta no almoço do Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#HojeTemJaponês #Sushi #AlmoçoNoVilla #VillaPalhano #GlebaPalhano",
     "thumb_ms": 3635,
     "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "ft-paodequeijo",
+    "client": "villa",
+    "at": "2026-12-10T08:30:00-03:00",
+    "media": "media/villa/ft-paodequeijo.mp4",
+    "caption": "Pão de queijo pra acompanhar o café. ☕\n\nVem tomar café no Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#PãoDeQueijo #CaféDaManhã #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
   },
@@ -1742,13 +1760,12 @@
     "tries": 0
   },
   {
-    "id": "dd-empada-r2",
+    "id": "ft-gelado",
     "client": "villa",
     "at": "2026-12-10T15:00:00-03:00",
-    "media": "media/villa/dd-empada.mp4",
-    "caption": "Empada no Villa. 😋 Massinha que desmancha na boca.\n\nPassa no Villa e pede o seu.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Empada #LancheNoVilla #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 3635,
-    "validade_h": 6,
+    "media": "media/villa/ft-gelado.mp4",
+    "caption": "Uma pausa gelada no meio do dia. 🍋\n\nVem dar uma passada no Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#PausaGelada #Café #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
   },
@@ -1764,13 +1781,12 @@
     "tries": 0
   },
   {
-    "id": "dd-salgados-r2",
+    "id": "ft-lanche",
     "client": "villa",
     "at": "2026-12-14T08:30:00-03:00",
-    "media": "media/villa/dd-salgados.mp4",
-    "caption": "Salgados assados no Villa. 😋 Douradinhos e perfeitos pro seu lanche.\n\nPassa no Villa e pede o seu.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#SalgadosAssados #LancheNoVilla #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 3635,
-    "validade_h": 6,
+    "media": "media/villa/ft-lanche.mp4",
+    "caption": "Lanche com café, do jeito que a tarde pede. ☕\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Lanche #Café #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
   },
@@ -1786,6 +1802,16 @@
     "tries": 0
   },
   {
+    "id": "ft-saladas",
+    "client": "villa",
+    "at": "2026-12-16T09:30:00-03:00",
+    "media": "media/villa/ft-saladas.mp4",
+    "caption": "Saladas variadas no buffet do Villa. 🥗\n\nCor no prato e leveza no almoço.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Saladas #AlmoçoNoVilla #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "dd-japones-4-r2",
     "client": "villa",
     "at": "2026-12-16T11:00:00-03:00",
@@ -1793,6 +1819,16 @@
     "caption": "Bora de japonês? Hoje tem sushi no buffet do Villa. 🍣\n\nVem almoçar com a gente.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Japonês #Sushi #AlmoçoNoVilla #VillaPalhano #GlebaPalhano",
     "thumb_ms": 3635,
     "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "ft-assado",
+    "client": "villa",
+    "at": "2026-12-17T09:30:00-03:00",
+    "media": "media/villa/ft-assado.mp4",
+    "caption": "Um dos destaques do nosso buffet. 🍽️\n\nVem almoçar com a gente.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #Buffet #ComidaDeVerdade #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
   },
@@ -1808,13 +1844,12 @@
     "tries": 0
   },
   {
-    "id": "dd-mocaccino-r2",
+    "id": "ft-vitrine",
     "client": "villa",
     "at": "2026-12-17T15:00:00-03:00",
-    "media": "media/villa/dd-mocaccino.mp4",
-    "caption": "Mocaccino no Villa. ☕ Com base de Nutella ou, se preferir, de doce de leite.\n\nPassa no Villa e pede o seu.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Mocaccino #Cafe #CafeNoVilla #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 3635,
-    "validade_h": 6,
+    "media": "media/villa/ft-vitrine.mp4",
+    "caption": "Escolha o seu prato: o buffet do Villa fica todo à vista. 🍽️\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #Buffet #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
   },
@@ -1830,13 +1865,12 @@
     "tries": 0
   },
   {
-    "id": "dd-chocolate-quente-r2",
+    "id": "ft-almoco",
     "client": "villa",
-    "at": "2026-12-21T08:30:00-03:00",
-    "media": "media/villa/dd-chocolate-quente.mp4",
-    "caption": "Chocolate quente no Villa. 🍫 Cremoso e quentinho pra qualquer dia.\n\nPassa no Villa e pede o seu.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#ChocolateQuente #CafeNoVilla #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 3635,
-    "validade_h": 6,
+    "at": "2026-12-21T10:00:00-03:00",
+    "media": "media/villa/ft-almoco.mp4",
+    "caption": "Hora do almoço no Villa. 🍽️\n\nBuffet variado, de segunda a sexta.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #HoraDoAlmoço #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
   },
@@ -1848,6 +1882,16 @@
     "caption": "Soda italiana no Villa. 🥤 Gelada, borbulhante e cheia de cor.\n\nPassa no Villa e pede o seu.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#SodaItaliana #VillaPalhano #GlebaPalhano",
     "thumb_ms": 3635,
     "validade_h": 6,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "ft-torta",
+    "client": "villa",
+    "at": "2026-12-23T08:30:00-03:00",
+    "media": "media/villa/ft-torta.mp4",
+    "caption": "Uma fatia de torta pra acompanhar o café. ☕\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Torta #Café #VillaPalhano #GlebaPalhano",
+    "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
   },
