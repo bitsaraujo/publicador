@@ -1673,8 +1673,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-03_102115.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-03T13:33:00.156Z",
+    "ig_media_id": "17971650684249504",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4044019932849771256",
+    "error": null
   },
   {
     "id": "dd-rabada-2-r2",
