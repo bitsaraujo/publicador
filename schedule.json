@@ -1702,8 +1702,12 @@
     "media": "media/villa/ft-sonho.mp4",
     "caption": "Sonho recheado no café do Villa. ✨\n\nPara aquela pausa da tarde.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#SonhoRecheado #CaféDaTarde #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-03T18:21:07.002Z",
+    "ig_media_id": "18121601141148088",
+    "permalink": "https://www.instagram.com/reel/DgfwnSbsH-p/",
+    "error": null
   },
   {
     "id": "dd-feijoada-r2",
