@@ -1710,22 +1710,11 @@
     "error": null
   },
   {
-    "id": "dd-feijoada-r2",
+    "id": "ft-buffet",
     "client": "villa",
-    "at": "2026-12-04T11:00:00-03:00",
-    "media": "media/villa/dd-feijoada.mp4",
-    "caption": "Hoje tem feijoada no buffet do Villa. 🍲 Feijão preto encorpado, direto do buffet.\n\nVem almoçar com a gente.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#HojeTemFeijoada #Feijoada #AlmoçoNoVilla #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 3635,
-    "validade_h": 3,
-    "status": "pending",
-    "tries": 0
-  },
-  {
-    "id": "ft-omelete",
-    "client": "villa",
-    "at": "2026-12-07T08:30:00-03:00",
-    "media": "media/villa/ft-omelete.mp4",
-    "caption": "Bom dia começa aqui: omelete com salada e um café. ☕\n\nVem tomar café da manhã no Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#CaféDaManhã #BomDia #VillaPalhano #GlebaPalhano",
+    "at": "2026-12-04T10:00:00-03:00",
+    "media": "media/villa/ft-buffet.mp4",
+    "caption": "O almoço do Villa. 🍽️\n\nBuffet variado, de segunda a sexta.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #Buffet #ComidaDeVerdade #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
@@ -1733,7 +1722,7 @@
   {
     "id": "dd-cappuccino-r2",
     "client": "villa",
-    "at": "2026-12-08T15:00:00-03:00",
+    "at": "2026-12-07T15:00:00-03:00",
     "media": "media/villa/dd-cappuccino.mp4",
     "caption": "Cappuccino no Villa. ☕ Espuma cremosa e aquele abraço em forma de café.\n\nPassa no Villa e pede o seu.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Cappuccino #Cafe #CafeNoVilla #VillaPalhano #GlebaPalhano",
     "thumb_ms": 3635,
@@ -1742,11 +1731,11 @@
     "tries": 0
   },
   {
-    "id": "ft-buffet",
+    "id": "ft-paodequeijo",
     "client": "villa",
-    "at": "2026-12-09T09:30:00-03:00",
-    "media": "media/villa/ft-buffet.mp4",
-    "caption": "O almoço do Villa. 🍽️\n\nBuffet variado, de segunda a sexta.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #Buffet #ComidaDeVerdade #VillaPalhano #GlebaPalhano",
+    "at": "2026-12-08T08:30:00-03:00",
+    "media": "media/villa/ft-paodequeijo.mp4",
+    "caption": "Pão de queijo pra acompanhar o café. ☕\n\nVem tomar café no Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#PãoDeQueijo #CaféDaManhã #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
@@ -1757,27 +1746,6 @@
     "at": "2026-12-09T11:00:00-03:00",
     "media": "media/villa/dd-japones-3.mp4",
     "caption": "Japonês no buffet de hoje. 🍣\n\nToda quarta no almoço do Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#HojeTemJaponês #Sushi #AlmoçoNoVilla #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 3635,
-    "validade_h": 3,
-    "status": "pending",
-    "tries": 0
-  },
-  {
-    "id": "ft-paodequeijo",
-    "client": "villa",
-    "at": "2026-12-10T08:30:00-03:00",
-    "media": "media/villa/ft-paodequeijo.mp4",
-    "caption": "Pão de queijo pra acompanhar o café. ☕\n\nVem tomar café no Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#PãoDeQueijo #CaféDaManhã #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 4826,
-    "status": "pending",
-    "tries": 0
-  },
-  {
-    "id": "dd-rabada-3-r2",
-    "client": "villa",
-    "at": "2026-12-10T11:00:00-03:00",
-    "media": "media/villa/dd-rabada-3.mp4",
-    "caption": "Rabada no buffet de hoje. 🍲 Cozida até soltar do osso.\n\nPassa aqui no almoço.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#HojeTemRabada #Rabada #AlmoçoNoVilla #VillaPalhano #GlebaPalhano",
     "thumb_ms": 3635,
     "validade_h": 3,
     "status": "pending",
@@ -1805,11 +1773,11 @@
     "tries": 0
   },
   {
-    "id": "ft-lanche",
+    "id": "ft-omelete",
     "client": "villa",
     "at": "2026-12-14T08:30:00-03:00",
-    "media": "media/villa/ft-lanche.mp4",
-    "caption": "Lanche com café, do jeito que a tarde pede. ☕\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Lanche #Café #VillaPalhano #GlebaPalhano",
+    "media": "media/villa/ft-omelete.mp4",
+    "caption": "Bom dia começa aqui: omelete com salada e um café. ☕\n\nVem tomar café da manhã no Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#CaféDaManhã #BomDia #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
@@ -1836,27 +1804,6 @@
     "tries": 0
   },
   {
-    "id": "dd-japones-4-r2",
-    "client": "villa",
-    "at": "2026-12-16T11:00:00-03:00",
-    "media": "media/villa/dd-japones-4.mp4",
-    "caption": "Bora de japonês? Hoje tem sushi no buffet do Villa. 🍣\n\nVem almoçar com a gente.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Japonês #Sushi #AlmoçoNoVilla #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 3635,
-    "validade_h": 3,
-    "status": "pending",
-    "tries": 0
-  },
-  {
-    "id": "ft-assado",
-    "client": "villa",
-    "at": "2026-12-17T09:30:00-03:00",
-    "media": "media/villa/ft-assado.mp4",
-    "caption": "Um dos destaques do nosso buffet. 🍽️\n\nVem almoçar com a gente.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #Buffet #ComidaDeVerdade #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 4826,
-    "status": "pending",
-    "tries": 0
-  },
-  {
     "id": "dd-rabada-4-r2",
     "client": "villa",
     "at": "2026-12-17T11:00:00-03:00",
@@ -1868,32 +1815,11 @@
     "tries": 0
   },
   {
-    "id": "ft-vitrine",
+    "id": "ft-torta",
     "client": "villa",
-    "at": "2026-12-17T15:00:00-03:00",
-    "media": "media/villa/ft-vitrine.mp4",
-    "caption": "Escolha o seu prato: o buffet do Villa fica todo à vista. 🍽️\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #Buffet #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 4826,
-    "status": "pending",
-    "tries": 0
-  },
-  {
-    "id": "dd-feijoada-3-r2",
-    "client": "villa",
-    "at": "2026-12-18T11:00:00-03:00",
-    "media": "media/villa/dd-feijoada-3.mp4",
-    "caption": "Feijoada no buffet de hoje. 🍲 Encorpada e cheia de sabor.\n\nPassa aqui no almoço.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#HojeTemFeijoada #Feijoada #AlmoçoNoVilla #VillaPalhano #GlebaPalhano",
-    "thumb_ms": 3635,
-    "validade_h": 3,
-    "status": "pending",
-    "tries": 0
-  },
-  {
-    "id": "ft-almoco",
-    "client": "villa",
-    "at": "2026-12-21T10:00:00-03:00",
-    "media": "media/villa/ft-almoco.mp4",
-    "caption": "Hora do almoço no Villa. 🍽️\n\nBuffet variado, de segunda a sexta.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #HoraDoAlmoço #VillaPalhano #GlebaPalhano",
+    "at": "2026-12-18T15:00:00-03:00",
+    "media": "media/villa/ft-torta.mp4",
+    "caption": "Uma fatia de torta pra acompanhar o café. ☕\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Torta #Café #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
@@ -1901,7 +1827,7 @@
   {
     "id": "dd-soda-r2",
     "client": "villa",
-    "at": "2026-12-22T15:00:00-03:00",
+    "at": "2026-12-21T15:00:00-03:00",
     "media": "media/villa/dd-soda.mp4",
     "caption": "Soda italiana no Villa. 🥤 Gelada, borbulhante e cheia de cor.\n\nPassa no Villa e pede o seu.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#SodaItaliana #VillaPalhano #GlebaPalhano",
     "thumb_ms": 3635,
@@ -1910,11 +1836,11 @@
     "tries": 0
   },
   {
-    "id": "ft-torta",
+    "id": "ft-vitrine",
     "client": "villa",
-    "at": "2026-12-23T08:30:00-03:00",
-    "media": "media/villa/ft-torta.mp4",
-    "caption": "Uma fatia de torta pra acompanhar o café. ☕\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Torta #Café #VillaPalhano #GlebaPalhano",
+    "at": "2026-12-22T10:00:00-03:00",
+    "media": "media/villa/ft-vitrine.mp4",
+    "caption": "Escolha o seu prato: o buffet do Villa fica todo à vista. 🍽️\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #Buffet #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
     "status": "pending",
     "tries": 0
