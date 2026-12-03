@@ -1665,6 +1665,18 @@
     "error": null
   },
   {
+    "id": "cardapio-2026-12-03",
+    "client": "villa",
+    "tipo": "story",
+    "at": "2026-12-03T10:24:00-03:00",
+    "media": "media/villa/cardapio-2026-12-03.jpg",
+    "caption": "",
+    "origem": "cardapio_2026-12-03_102115.png",
+    "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "dd-rabada-2-r2",
     "client": "villa",
     "at": "2026-12-03T11:00:00-03:00",
