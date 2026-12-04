@@ -68,6 +68,8 @@ async function publicar(p) {
   if (!token) throw new Error(`sem chave para ${p.client}`);
   const url = new URL(p.media, PAGES).href;
   if (!(await urlNoAr(url))) return "midia-fora";
+  const cover = p.cover ? new URL(p.cover, PAGES).href : null;
+  if (cover && !(await urlNoAr(cover))) return "midia-fora";
 
   const caption = (p.caption || "").slice(0, 2200);
   const story = p.tipo === "story"; // story nao tem legenda nem aparece em me/media
@@ -87,7 +89,7 @@ async function publicar(p) {
   const params = story
     ? { media_type: "STORIES", image_url: url } // imagem precisa ser JPEG
     : p.media.endsWith(".mp4")
-      ? { media_type: "REELS", video_url: url, caption, share_to_feed: "true", thumb_offset: String(p.thumb_ms ?? 4000) }
+      ? { media_type: "REELS", video_url: url, caption, share_to_feed: "true", ...(cover ? { cover_url: cover } : { thumb_offset: String(p.thumb_ms ?? 4000) }) }
       : { image_url: url, caption }; // imagem precisa ser JPEG
   const { id: container } = await igPost("me/media", params, token);
   await esperarProcessar(container, token);
@@ -96,6 +98,7 @@ async function publicar(p) {
   Object.assign(p, { status: "posted", posted_at: new Date().toISOString(), ig_media_id: id, permalink: info.permalink || null, error: null });
   // libera espaco no Pages (limite 1 GB), a nao ser que o mesmo video volte em outra data
   if (!sched.some((o) => o !== p && o.status === "pending" && o.media === p.media)) fs.rmSync(path.join(ROOT, p.media), { force: true });
+  if (p.cover && !sched.some((o) => o !== p && o.status === "pending" && o.cover === p.cover)) fs.rmSync(path.join(ROOT, p.cover), { force: true });
   return "ok";
 }
 

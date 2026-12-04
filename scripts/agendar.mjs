@@ -78,10 +78,19 @@ for (const id of idsArg.split(",").map((s) => s.trim()).filter(Boolean)) {
   if (fs.statSync(src).size > MAX_MB * 2 ** 20) comprimir(src, dst);
   else fs.copyFileSync(src, dst);
 
+  // capa do Reel no feed (jpg 1080x1920): post.capa no posts.json do cliente
+  let cover;
+  if (post.capa) {
+    const capaSrc = winPath(post.capa);
+    if (!fs.existsSync(capaSrc)) throw new Error(`capa nao encontrada: ${capaSrc}`);
+    cover = `media/${clientId}/${post.id}-capa.jpg`;
+    fs.copyFileSync(capaSrc, path.join(ROOT, cover));
+  }
+
   const at = proximo.next().value;
   ocupados.add(at.slice(0, 10));
   const caption = [post.legenda, post.hashtags].filter(Boolean).join("\n\n");
-  sched.push({ id: entryId, client: clientId, at, media, caption, thumb_ms: capaMs(dst), ...(validade ? { validade_h: validade } : {}), status: "pending", tries: 0 });
+  sched.push({ id: entryId, client: clientId, at, media, caption, thumb_ms: capaMs(dst), ...(cover ? { cover } : {}), ...(validade ? { validade_h: validade } : {}), status: "pending", tries: 0 });
   feitos.push(`${at.slice(0, 16).replace("T", " ")}  ${clientId}/${entryId}  (${(fs.statSync(dst).size / 2 ** 20).toFixed(1)} MB)`);
 }
 
