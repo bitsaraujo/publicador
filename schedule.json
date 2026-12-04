@@ -1724,6 +1724,18 @@
     "error": null
   },
   {
+    "id": "cardapio-2026-12-04",
+    "client": "villa",
+    "tipo": "story",
+    "at": "2026-12-04T10:15:00-03:00",
+    "media": "media/villa/cardapio-2026-12-04.jpg",
+    "caption": "",
+    "origem": "cardapio_2026-12-04_101241.png",
+    "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "dd-cappuccino-r2",
     "client": "villa",
     "at": "2026-12-07T15:00:00-03:00",
