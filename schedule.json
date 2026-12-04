@@ -1716,8 +1716,12 @@
     "media": "media/villa/ft-buffet.mp4",
     "caption": "O almoço do Villa. 🍽️\n\nBuffet variado, de segunda a sexta.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #Buffet #ComidaDeVerdade #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-04T13:14:43.867Z",
+    "ig_media_id": "18225738691351716",
+    "permalink": "https://www.instagram.com/reel/DghyVrOh6FH/",
+    "error": null
   },
   {
     "id": "dd-cappuccino-r2",
