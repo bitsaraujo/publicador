@@ -1778,8 +1778,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-07_105641.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-07T14:15:47.259Z",
+    "ig_media_id": "18108836213001862",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4046940570950688003",
+    "error": null
   },
   {
     "id": "dd-cappuccino-r2",
