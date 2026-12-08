@@ -1853,9 +1853,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-08_110021.png",
     "validade_h": 3,
-    "status": "pending",
+    "status": "posted",
     "tries": 1,
-    "error": "me/media_publish: Media ID is not available (code 9007/2207027)"
+    "error": null,
+    "posted_at": "2026-12-08T14:25:32.270Z",
+    "ig_media_id": "18186103405428750",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4047670257607027974"
   },
   {
     "id": "09-ddc",
@@ -1865,8 +1868,12 @@
     "caption": "Deve para algum banco? Conheça o DDC.\n\nExiste um documento que muita gente desconhece: o Documento Descritivo de Crédito, o DDC. Ele reúne informações importantes sobre a sua operação bancária, como saldo devedor, evolução da dívida, taxas de juros, encargos e condições de pagamento.\n\nO banco é obrigado a fornecer esse documento nas operações abrangidas pela regulamentação do Banco Central. Se a solicitação for presencial, a entrega deve ser imediata. Pelos demais canais de atendimento, o prazo é de até um dia útil.\n\nAntes de renegociar ou questionar uma dívida, é preciso compreender como ela foi formada. Com o DDC, é possível avaliar a evolução do saldo e identificar pontos que merecem uma análise jurídica mais aprofundada.\n\nAntes de aceitar o valor que o banco está cobrando, conheça os documentos e as informações da sua dívida.\nWhatsApp (43) 3026-9010\n\nPullin de Araujo & Advogados Associados | OAB/PR 5.056\n\n#direitobancario #dividabancaria #bancocentral #direitodoconsumidor",
     "thumb_ms": 47280,
     "cover": "media/pullin/09-ddc-capa.jpg",
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-08T14:26:32.652Z",
+    "ig_media_id": "18080899469727663",
+    "permalink": "https://www.instagram.com/reel/DgsNs1mOJ-u/",
+    "error": null
   },
   {
     "id": "08-pior-coisa",
