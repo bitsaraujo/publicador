@@ -1848,17 +1848,13 @@
     "id": "cardapio-2026-12-08",
     "client": "villa",
     "tipo": "story",
-    "at": "2026-12-08T10:38:00-03:00",
+    "at": "2026-12-08T11:03:00-03:00",
     "media": "media/villa/cardapio-2026-12-08.jpg",
     "caption": "",
-    "origem": "cardapio_2026-12-08_103527.png",
+    "origem": "cardapio_2026-12-08_110021.png",
     "validade_h": 3,
-    "status": "posted",
-    "tries": 0,
-    "posted_at": "2026-12-08T13:53:23.368Z",
-    "ig_media_id": "18430123012156738",
-    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4047654055362776575",
-    "error": null
+    "status": "pending",
+    "tries": 0
   },
   {
     "id": "09-ddc",
