@@ -1853,8 +1853,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-08_103527.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-08T13:53:23.368Z",
+    "ig_media_id": "18430123012156738",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4047654055362776575",
+    "error": null
   },
   {
     "id": "09-ddc",
