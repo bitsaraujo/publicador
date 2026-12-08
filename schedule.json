@@ -1854,7 +1854,8 @@
     "origem": "cardapio_2026-12-08_110021.png",
     "validade_h": 3,
     "status": "pending",
-    "tries": 0
+    "tries": 1,
+    "error": "me/media_publish: Media ID is not available (code 9007/2207027)"
   },
   {
     "id": "09-ddc",
