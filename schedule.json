@@ -1822,8 +1822,12 @@
     "media": "media/villa/ft-paodequeijo.mp4",
     "caption": "Pão de queijo pra acompanhar o café. ☕\n\nVem tomar café no Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#PãoDeQueijo #CaféDaManhã #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-08T11:38:54.814Z",
+    "ig_media_id": "18128843938945758",
+    "permalink": "https://www.instagram.com/reel/Dgr6jeSy1ZJ/",
+    "error": null
   },
   {
     "id": "dd-japones-3-r2",
