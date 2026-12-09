@@ -1899,8 +1899,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-09_101631.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-09T13:29:14.378Z",
+    "ig_media_id": "18021865430972302",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4048366676236565125",
+    "error": null
   },
   {
     "id": "dd-japones-3-r2",
