@@ -1945,8 +1945,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-10_120700.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-10T15:15:46.955Z",
+    "ig_media_id": "17887928208526031",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4049145095907909917",
+    "error": null
   },
   {
     "id": "ft-gelado",
