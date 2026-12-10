@@ -1937,6 +1937,18 @@
     "error": null
   },
   {
+    "id": "cardapio-2026-12-10",
+    "client": "villa",
+    "tipo": "story",
+    "at": "2026-12-10T12:09:00-03:00",
+    "media": "media/villa/cardapio-2026-12-10.jpg",
+    "caption": "",
+    "origem": "cardapio_2026-12-10_120700.png",
+    "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "ft-gelado",
     "client": "villa",
     "at": "2026-12-10T15:00:00-03:00",
