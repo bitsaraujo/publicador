@@ -1988,8 +1988,12 @@
     "media": "media/villa/ft-omelete.mp4",
     "caption": "Bom dia começa aqui: omelete com salada e um café. ☕\n\nVem tomar café da manhã no Villa.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#CaféDaManhã #BomDia #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-14T11:41:15.896Z",
+    "ig_media_id": "18116780261240775",
+    "permalink": "https://www.instagram.com/reel/Dg7XmCVBv-p/",
+    "error": null
   },
   {
     "id": "dd-pao-na-chapa-r2",
