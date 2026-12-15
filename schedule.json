@@ -2012,6 +2012,16 @@
     "error": null
   },
   {
+    "id": "pn01-sindico",
+    "client": "plugin",
+    "at": "2026-12-15T14:10:00-03:00",
+    "media": "media/plugin/pn01-sindico.mp4",
+    "caption": "Síndico, o carro elétrico já chegou na garagem. Quando o morador pedir carregador, a gente mostra a sequência de passos, do diagnóstico à solução completa. Link na bio.\n\n#Sindico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "dd-pao-na-chapa-r2",
     "client": "villa",
     "at": "2026-12-15T15:00:00-03:00",
@@ -2023,12 +2033,72 @@
     "tries": 0
   },
   {
+    "id": "pn03-quem-carrega-paga",
+    "client": "plugin",
+    "at": "2026-12-15T17:40:00-03:00",
+    "media": "media/plugin/pn03-quem-carrega-paga.mp4",
+    "caption": "Quem carrega, paga. Só isso. Com a infraestrutura individualizada, cada usuário paga apenas a energia que carregou. Link na bio.\n\n#Individualizacao #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn11-normas",
+    "client": "plugin",
+    "at": "2026-12-15T20:25:00-03:00",
+    "media": "media/plugin/pn11-normas.mp4",
+    "caption": "100% dentro da norma ABNT. Conformidade com NBR 5410, NBR 17019:2022 e IEC 60364-7-722. Link na bio.\n\n#NBR17019 #Engenharia #CarregadorCarroEletrico #Condominio #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn02-primeira-visita",
+    "client": "plugin",
+    "at": "2026-12-16T08:20:00-03:00",
+    "media": "media/plugin/pn02-primeira-visita.mp4",
+    "caption": "O que acontece na primeira visita? A gente conversa e mostra a sequência de passos a serem tomados, do diagnóstico à solução completa. Link na bio.\n\n#PrimeiraVisita #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "ft-saladas",
     "client": "villa",
     "at": "2026-12-16T09:30:00-03:00",
     "media": "media/villa/ft-saladas.mp4",
     "caption": "Saladas variadas no buffet do Villa. 🥗\n\nCor no prato e leveza no almoço.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Saladas #AlmoçoNoVilla #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn32-estacionou-carregou",
+    "client": "plugin",
+    "at": "2026-12-16T12:35:00-03:00",
+    "media": "media/plugin/pn32-estacionou-carregou.mp4",
+    "caption": "Chegou, estacionou, carregou. A rotina de quem recarrega o carro elétrico na própria garagem. Link na bio.\n\n#CarroEletrico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn21-40-anos",
+    "client": "plugin",
+    "at": "2026-12-16T19:10:00-03:00",
+    "media": "media/plugin/pn21-40-anos.mp4",
+    "caption": "Mais de 40 anos de experiência em projetos de grande porte e alta complexidade, por trás de cada instalação. Link na bio.\n\n#EngenhariaEletrica #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn04-assembleia",
+    "client": "plugin",
+    "at": "2026-12-17T09:05:00-03:00",
+    "media": "media/plugin/pn04-assembleia.mp4",
+    "caption": "Assembleia sobre carregadores no condomínio? A Plug-In Power participa e apresenta as soluções possíveis, com uma ideia de custo de cada uma. Link na bio.\n\n#Assembleia #Sindico #CarregadorCarroEletrico #Condominio #Curitiba",
+    "thumb_ms": 4800,
     "status": "pending",
     "tries": 0
   },
@@ -2044,12 +2114,122 @@
     "tries": 0
   },
   {
+    "id": "pn12-nao-paga",
+    "client": "plugin",
+    "at": "2026-12-17T13:20:00-03:00",
+    "media": "media/plugin/pn12-nao-paga.mp4",
+    "caption": "Morador sem carro elétrico não paga a recarga de quem tem. Com a infraestrutura individualizada, cada morador paga só o que carrega. Link na bio.\n\n#Individualizacao #Sindico #CarregadorCarroEletrico #Condominio #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn16-empresas-frotas",
+    "client": "plugin",
+    "at": "2026-12-17T18:45:00-03:00",
+    "media": "media/plugin/pn16-empresas-frotas.mp4",
+    "caption": "Recarga de carro elétrico para empresas, frotas e estacionamentos: planejamento elétrico completo, painéis dedicados e laudos técnicos. Link na bio.\n\n#GrandesProjetos #Frotas #Estacionamento #CarregadorCarroEletrico #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn10-todos-ou-alguns",
+    "client": "plugin",
+    "at": "2026-12-18T08:40:00-03:00",
+    "media": "media/plugin/pn10-todos-ou-alguns.mp4",
+    "caption": "Carregador para todos os moradores ou só para alguns? É uma das primeiras conversas do condomínio. Na primeira visita, a gente discute as alternativas e o que vocês querem. Link na bio.\n\n#Sindico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn28-400-instalacoes",
+    "client": "plugin",
+    "at": "2026-12-18T12:10:00-03:00",
+    "media": "media/plugin/pn28-400-instalacoes.mp4",
+    "caption": "+400 instalações realizadas, 100% dentro da norma ABNT. Link na bio.\n\n#PlugInPower #NBR17019 #CarregadorCarroEletrico #Condominio #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "ft-torta",
     "client": "villa",
     "at": "2026-12-18T15:00:00-03:00",
     "media": "media/villa/ft-torta.mp4",
     "caption": "Uma fatia de torta pra acompanhar o café. ☕\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Torta #Café #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn22-sem-sobrecarregar",
+    "client": "plugin",
+    "at": "2026-12-18T17:55:00-03:00",
+    "media": "media/plugin/pn22-sem-sobrecarregar.mp4",
+    "caption": "Mais carros na garagem? Quando necessário, o gerenciamento de carga distribui a recarga entre os pontos, sem sobrecarregar a entrada. Link na bio.\n\n#GerenciamentoDeCarga #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn19-morador-pediu",
+    "client": "plugin",
+    "at": "2026-12-19T10:15:00-03:00",
+    "media": "media/plugin/pn19-morador-pediu.mp4",
+    "caption": "Morador pediu carregador de carro elétrico? O primeiro passo é conversar sobre as alternativas e sobre o que o condomínio quer. Link na bio.\n\n#Sindico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn14-protecoes",
+    "client": "plugin",
+    "at": "2026-12-19T16:30:00-03:00",
+    "media": "media/plugin/pn14-protecoes.mp4",
+    "caption": "Circuito exclusivo e proteções DR e DPS: é assim que a Plug-In Power instala. Link na bio.\n\n#Instalacao #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn26-frota",
+    "client": "plugin",
+    "at": "2026-12-20T11:05:00-03:00",
+    "media": "media/plugin/pn26-frota.mp4",
+    "caption": "Frota elétrica pede planejamento. Projeto conforme NBR 5410 e NBR 17019, com responsável técnico registrado no CREA. Link na bio.\n\n#GrandesProjetos #Frotas #CarregadorCarroEletrico #Engenharia #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn30-pronto-pro-eletrico",
+    "client": "plugin",
+    "at": "2026-12-20T19:20:00-03:00",
+    "media": "media/plugin/pn30-pronto-pro-eletrico.mp4",
+    "caption": "Seu condomínio pronto pro carro elétrico. +400 instalações e mais de 40 anos de engenharia elétrica, em Curitiba e região metropolitana. Link na bio.\n\n#CuritibaPR #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn31-ja-conversou",
+    "client": "plugin",
+    "at": "2026-12-21T08:30:00-03:00",
+    "media": "media/plugin/pn31-ja-conversou.mp4",
+    "caption": "O carro elétrico já faz parte da garagem. O seu condomínio já conversou sobre recarga? Conta pra gente nos comentários. Link na bio.\n\n#Sindico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn07-carga",
+    "client": "plugin",
+    "at": "2026-12-21T12:50:00-03:00",
+    "media": "media/plugin/pn07-carga.mp4",
+    "caption": "Vários carros, carga sob controle. Quando necessário, o gerenciamento de carga faz a distribuição inteligente entre os pontos de recarga, sem sobrecarregar a entrada. Link na bio.\n\n#GerenciamentoDeCarga #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
     "status": "pending",
     "tries": 0
   },
@@ -2065,12 +2245,62 @@
     "tries": 0
   },
   {
+    "id": "pn33-vamos-conversar",
+    "client": "plugin",
+    "at": "2026-12-21T18:25:00-03:00",
+    "media": "media/plugin/pn33-vamos-conversar.mp4",
+    "caption": "Carro elétrico no condomínio? Vamos conversar. Síndico ou morador, conte pra gente como é a garagem do seu prédio. Link na bio.\n\n#Sindico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn15-solucoes-na-mesa",
+    "client": "plugin",
+    "at": "2026-12-22T09:15:00-03:00",
+    "media": "media/plugin/pn15-solucoes-na-mesa.mp4",
+    "caption": "Para decidir sobre carregadores, o condomínio precisa ver as opções. Na assembleia, a gente apresenta as soluções possíveis e uma ideia de custo de cada uma. Link na bio.\n\n#Assembleia #Sindico #CarregadorCarroEletrico #Condominio #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "ft-vitrine",
     "client": "villa",
     "at": "2026-12-22T10:00:00-03:00",
     "media": "media/villa/ft-vitrine.mp4",
     "caption": "Escolha o seu prato: o buffet do Villa fica todo à vista. 🍽️\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#AlmoçoNoVilla #Buffet #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn34-qual-sua-duvida",
+    "client": "plugin",
+    "at": "2026-12-22T13:05:00-03:00",
+    "media": "media/plugin/pn34-qual-sua-duvida.mp4",
+    "caption": "Qual a sua dúvida sobre recarga de carro elétrico no condomínio? Escreva nos comentários ou mande uma mensagem pra gente.\n\n#CarroEletrico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn24-curitiba-regiao",
+    "client": "plugin",
+    "at": "2026-12-22T19:40:00-03:00",
+    "media": "media/plugin/pn24-curitiba-regiao.mp4",
+    "caption": "Recarga de carro elétrico para condomínios em Curitiba e região metropolitana. Fale com a Plug-In Power. Link na bio.\n\n#CuritibaPR #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn29-tres-perguntas",
+    "client": "plugin",
+    "at": "2026-12-23T09:50:00-03:00",
+    "media": "media/plugin/pn29-tres-perguntas.mp4",
+    "caption": "Três perguntas para o condomínio antes de decidir sobre carregadores: a solução é para todos ou só para alguns? Quantos pontos hoje? Quanto custa cada alternativa? Link na bio.\n\n#Sindico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
+    "thumb_ms": 4800,
     "status": "pending",
     "tries": 0
   },
@@ -2082,6 +2312,16 @@
     "caption": "Hoje tem japonês no buffet do Villa. 🍣 Sushi direto no buffet.\n\nVem almoçar com a gente.\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#HojeTemJapones #Sushi #AlmoçoNoVilla #VillaPalhano #GlebaPalhano",
     "thumb_ms": 3635,
     "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
+    "id": "pn18-pauta-2027",
+    "client": "plugin",
+    "at": "2026-12-23T17:10:00-03:00",
+    "media": "media/plugin/pn18-pauta-2027.mp4",
+    "caption": "Carregador de carro elétrico na pauta da primeira assembleia de 2027? A Plug-In Power apresenta as soluções possíveis e uma ideia de custo de cada uma. Link na bio.\n\n#Assembleia #Sindico #CarregadorCarroEletrico #Condominio #Curitiba",
+    "thumb_ms": 4800,
     "status": "pending",
     "tries": 0
   }
