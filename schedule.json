@@ -2047,8 +2047,12 @@
     "media": "media/plugin/pn03-quem-carrega-paga.mp4",
     "caption": "Quem carrega, paga. Só isso. Com a infraestrutura individualizada, cada usuário paga apenas a energia que carregou. Link na bio.\n\n#Individualizacao #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-15T20:41:39.889Z",
+    "ig_media_id": "17933258385580723",
+    "permalink": "https://www.instagram.com/reel/Dg-6OzSivq5/",
+    "error": null
   },
   {
     "id": "pn11-normas",
