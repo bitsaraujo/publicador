@@ -1996,6 +1996,18 @@
     "error": null
   },
   {
+    "id": "cardapio-2026-12-15",
+    "client": "villa",
+    "tipo": "story",
+    "at": "2026-12-15T10:31:00-03:00",
+    "media": "media/villa/cardapio-2026-12-15.jpg",
+    "caption": "",
+    "origem": "cardapio_2026-12-15_102831.png",
+    "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "dd-pao-na-chapa-r2",
     "client": "villa",
     "at": "2026-12-15T15:00:00-03:00",
