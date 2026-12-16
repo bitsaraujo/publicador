@@ -2133,8 +2133,12 @@
     "media": "media/plugin/pn21-40-anos.mp4",
     "caption": "Mais de 40 anos de experiência em projetos de grande porte e alta complexidade, por trás de cada instalação. Link na bio.\n\n#EngenhariaEletrica #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-16T22:11:25.077Z",
+    "ig_media_id": "18022271531975789",
+    "permalink": "https://www.instagram.com/reel/DhBpUmjixep/",
+    "error": null
   },
   {
     "id": "pn04-assembleia",
