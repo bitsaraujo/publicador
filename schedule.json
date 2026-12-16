@@ -2119,8 +2119,12 @@
     "media": "media/plugin/pn32-estacionou-carregou.mp4",
     "caption": "Chegou, estacionou, carregou. A rotina de quem recarrega o carro elétrico na própria garagem. Link na bio.\n\n#CarroEletrico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-16T15:39:00.717Z",
+    "ig_media_id": "18120185174621421",
+    "permalink": "https://www.instagram.com/reel/DhA8Z_5BPqd/",
+    "error": null
   },
   {
     "id": "pn21-40-anos",
