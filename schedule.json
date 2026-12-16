@@ -2105,8 +2105,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-16_095108.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-16T13:13:21.752Z",
+    "ig_media_id": "18006898629002006",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4053432129694393279",
+    "error": null
   },
   {
     "id": "pn32-estacionou-carregou",
