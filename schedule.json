@@ -2075,8 +2075,12 @@
     "media": "media/plugin/pn02-primeira-visita.mp4",
     "caption": "O que acontece na primeira visita? A gente conversa e mostra a sequência de passos a serem tomados, do diagnóstico à solução completa. Link na bio.\n\n#PrimeiraVisita #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-16T11:24:14.057Z",
+    "ig_media_id": "18089060084720807",
+    "permalink": "https://www.instagram.com/reel/DhAfPDroBoK/",
+    "error": null
   },
   {
     "id": "ft-saladas",
