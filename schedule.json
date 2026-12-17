@@ -2192,8 +2192,12 @@
     "media": "media/plugin/pn12-nao-paga.mp4",
     "caption": "Morador sem carro elétrico não paga a recarga de quem tem. Com a infraestrutura individualizada, cada morador paga só o que carrega. Link na bio.\n\n#Individualizacao #Sindico #CarregadorCarroEletrico #Condominio #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-17T16:25:08.912Z",
+    "ig_media_id": "18102995546659185",
+    "permalink": "https://www.instagram.com/reel/DhDmeKNqDyO/",
+    "error": null
   },
   {
     "id": "pn16-empresas-frotas",
