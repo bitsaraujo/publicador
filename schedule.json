@@ -2166,6 +2166,18 @@
     "tries": 0
   },
   {
+    "id": "cardapio-2026-12-17",
+    "client": "villa",
+    "tipo": "story",
+    "at": "2026-12-17T11:04:00-03:00",
+    "media": "media/villa/cardapio-2026-12-17.jpg",
+    "caption": "",
+    "origem": "cardapio_2026-12-17_110130.png",
+    "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "pn12-nao-paga",
     "client": "plugin",
     "at": "2026-12-17T13:20:00-03:00",
