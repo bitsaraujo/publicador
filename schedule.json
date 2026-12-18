@@ -2236,8 +2236,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-18_104717.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-18T13:53:24.963Z",
+    "ig_media_id": "17960781873289186",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4054901843621051338",
+    "error": null
   },
   {
     "id": "pn28-400-instalacoes",
