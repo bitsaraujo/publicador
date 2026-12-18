@@ -2250,8 +2250,12 @@
     "media": "media/plugin/pn28-400-instalacoes.mp4",
     "caption": "+400 instalações realizadas, 100% dentro da norma ABNT. Link na bio.\n\n#PlugInPower #NBR17019 #CarregadorCarroEletrico #Condominio #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-18T15:12:16.775Z",
+    "ig_media_id": "17974544576964028",
+    "permalink": "https://www.instagram.com/reel/DhGC6nTBoGH/",
+    "error": null
   },
   {
     "id": "ft-torta",
