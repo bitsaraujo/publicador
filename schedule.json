@@ -2228,6 +2228,18 @@
     "error": null
   },
   {
+    "id": "cardapio-2026-12-18",
+    "client": "villa",
+    "tipo": "story",
+    "at": "2026-12-18T10:50:00-03:00",
+    "media": "media/villa/cardapio-2026-12-18.jpg",
+    "caption": "",
+    "origem": "cardapio_2026-12-18_104717.png",
+    "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "pn28-400-instalacoes",
     "client": "plugin",
     "at": "2026-12-18T12:10:00-03:00",
