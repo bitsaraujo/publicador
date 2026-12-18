@@ -2278,8 +2278,12 @@
     "media": "media/plugin/pn22-sem-sobrecarregar.mp4",
     "caption": "Mais carros na garagem? Quando necessário, o gerenciamento de carga distribui a recarga entre os pontos, sem sobrecarregar a entrada. Link na bio.\n\n#GerenciamentoDeCarga #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-18T21:10:57.402Z",
+    "ig_media_id": "18387732547241815",
+    "permalink": "https://www.instagram.com/reel/DhGr-XXB1gR/",
+    "error": null
   },
   {
     "id": "pn19-morador-pediu",
