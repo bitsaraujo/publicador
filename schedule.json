@@ -2264,8 +2264,12 @@
     "media": "media/villa/ft-torta.mp4",
     "caption": "Uma fatia de torta pra acompanhar o café. ☕\n\n📍 João Wyclif, 111 — Gleba Palhano.\n\n#Torta #Café #VillaPalhano #GlebaPalhano",
     "thumb_ms": 4826,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-18T18:15:35.615Z",
+    "ig_media_id": "18139532246481374",
+    "permalink": "https://www.instagram.com/reel/DhGX663hULb/",
+    "error": null
   },
   {
     "id": "pn22-sem-sobrecarregar",
