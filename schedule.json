@@ -2292,8 +2292,12 @@
     "media": "media/plugin/pn19-morador-pediu.mp4",
     "caption": "Morador pediu carregador de carro elétrico? O primeiro passo é conversar sobre as alternativas e sobre o que o condomínio quer. Link na bio.\n\n#Sindico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-19T13:23:48.536Z",
+    "ig_media_id": "17876448033646061",
+    "permalink": "https://www.instagram.com/reel/DhIbTXVsKSq/",
+    "error": null
   },
   {
     "id": "pn14-protecoes",
