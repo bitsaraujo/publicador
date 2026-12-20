@@ -2320,8 +2320,12 @@
     "media": "media/plugin/pn26-frota.mp4",
     "caption": "Frota elétrica pede planejamento. Projeto conforme NBR 5410 e NBR 17019, com responsável técnico registrado no CREA. Link na bio.\n\n#GrandesProjetos #Frotas #CarregadorCarroEletrico #Engenharia #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-20T14:18:07.530Z",
+    "ig_media_id": "18125421433954639",
+    "permalink": "https://www.instagram.com/reel/DhLGUSFSAFS/",
+    "error": null
   },
   {
     "id": "pn30-pronto-pro-eletrico",
