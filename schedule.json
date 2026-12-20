@@ -2334,8 +2334,12 @@
     "media": "media/plugin/pn30-pronto-pro-eletrico.mp4",
     "caption": "Seu condomínio pronto pro carro elétrico. +400 instalações e mais de 40 anos de engenharia elétrica, em Curitiba e região metropolitana. Link na bio.\n\n#CuritibaPR #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-20T22:25:25.976Z",
+    "ig_media_id": "18119269279868599",
+    "permalink": "https://www.instagram.com/reel/DhL-E90RRKk/",
+    "error": null
   },
   {
     "id": "pn31-ja-conversou",
