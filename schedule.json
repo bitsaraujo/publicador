@@ -2356,6 +2356,18 @@
     "error": null
   },
   {
+    "id": "cardapio-2026-12-21",
+    "client": "villa",
+    "tipo": "story",
+    "at": "2026-12-21T11:25:00-03:00",
+    "media": "media/villa/cardapio-2026-12-21.jpg",
+    "caption": "",
+    "origem": "cardapio_2026-12-21_112214.png",
+    "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "pn07-carga",
     "client": "plugin",
     "at": "2026-12-21T12:50:00-03:00",
