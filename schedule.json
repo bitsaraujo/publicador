@@ -2364,8 +2364,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-21_112214.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-21T14:38:43.783Z",
+    "ig_media_id": "18137919244758992",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4057098965555972135",
+    "error": null
   },
   {
     "id": "pn07-carga",
