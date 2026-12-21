@@ -2378,8 +2378,12 @@
     "media": "media/plugin/pn07-carga.mp4",
     "caption": "Vários carros, carga sob controle. Quando necessário, o gerenciamento de carga faz a distribuição inteligente entre os pontos de recarga, sem sobrecarregar a entrada. Link na bio.\n\n#GerenciamentoDeCarga #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-21T15:53:30.493Z",
+    "ig_media_id": "18389836444234623",
+    "permalink": "https://www.instagram.com/reel/DhN2BgpBnbF/",
+    "error": null
   },
   {
     "id": "dd-soda-r2",
