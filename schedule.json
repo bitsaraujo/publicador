@@ -2451,8 +2451,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-22_112330.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-22T14:38:10.122Z",
+    "ig_media_id": "18385535695242135",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4057823471065645389",
+    "error": null
   },
   {
     "id": "pn34-qual-sua-duvida",
