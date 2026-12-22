@@ -2465,8 +2465,12 @@
     "media": "media/plugin/pn34-qual-sua-duvida.mp4",
     "caption": "Qual a sua dúvida sobre recarga de carro elétrico no condomínio? Escreva nos comentários ou mande uma mensagem pra gente.\n\n#CarroEletrico #CarregadorCarroEletrico #Condominio #Wallbox #Curitiba",
     "thumb_ms": 4800,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-22T16:14:17.421Z",
+    "ig_media_id": "18370076821301638",
+    "permalink": "https://www.instagram.com/reel/DhQdM1XNUAO/",
+    "error": null
   },
   {
     "id": "pn24-curitiba-regiao",
