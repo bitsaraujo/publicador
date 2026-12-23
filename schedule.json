@@ -2516,6 +2516,18 @@
     "error": null
   },
   {
+    "id": "cardapio-2026-12-23",
+    "client": "villa",
+    "tipo": "story",
+    "at": "2026-12-23T11:20:00-03:00",
+    "media": "media/villa/cardapio-2026-12-23.jpg",
+    "caption": "",
+    "origem": "cardapio_2026-12-23_111705.png",
+    "validade_h": 3,
+    "status": "pending",
+    "tries": 0
+  },
+  {
     "id": "pn18-pauta-2027",
     "client": "plugin",
     "at": "2026-12-23T17:10:00-03:00",
