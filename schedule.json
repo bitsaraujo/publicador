@@ -2524,8 +2524,12 @@
     "caption": "",
     "origem": "cardapio_2026-12-23_111705.png",
     "validade_h": 3,
-    "status": "pending",
-    "tries": 0
+    "status": "posted",
+    "tries": 0,
+    "posted_at": "2026-12-23T14:25:51.702Z",
+    "ig_media_id": "18140120263779293",
+    "permalink": "https://www.instagram.com/stories/villapalhanolondrina/4058542032582444092",
+    "error": null
   },
   {
     "id": "pn18-pauta-2027",
